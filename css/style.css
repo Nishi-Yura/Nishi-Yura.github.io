@@ -877,6 +877,22 @@ h1, h2, h3, h4, h5, h6 {
 .event-name {
     flex: 1;
 }
+.event-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem 1.2rem;
+    font-size: 0.85rem;
+    letter-spacing: 0.05em;
+}
+.event-links a {
+    color: #666;
+    text-decoration: underline;
+    text-underline-offset: 0.3em;
+}
+.event-links a:hover,
+.event-links a:focus-visible {
+    color: #1a1a1a;
+}
 .interview-link {
     display: inline-flex;
     align-items: center;
@@ -905,6 +921,14 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 @media screen and (max-width: 768px) {
+    .event-list li {
+        display: grid;
+        grid-template-columns: auto 1fr;
+        gap: 0.6rem 2rem;
+    }
+    .event-links {
+        grid-column: 2;
+    }
     .about-name-en {
         display: block;
         margin-left: 0;
